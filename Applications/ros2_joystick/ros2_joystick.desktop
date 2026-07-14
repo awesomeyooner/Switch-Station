@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ROS 2 Joystick
+GenericName=ROS 2 Joystick
+Exec=/home/aaron/Documents/Applications/ros2_joystick/run.sh
+Icon=/home/aaron/Documents/Applications/ros2_joystick/image.png
+Terminal=true
+Categories=Application;Network;
+Encoding=UTF-8

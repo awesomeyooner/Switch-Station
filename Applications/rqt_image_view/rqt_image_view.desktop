@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=rQt Image View
+GenericName=rQt Image View
+Exec=/home/aaron/Documents/Applications/rqt_image_view/run.sh
+Icon=/home/aaron/Documents/Applications/rqt_image_view/icon.png
+Terminal=true
+Categories=Application;Network;
+Encoding=UTF-8

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=RViz2
+GenericName=RViz2
+Exec=/home/aaron/Documents/Applications/rviz2/run.sh
+Icon=/home/aaron/Documents/Applications/rviz2/icon.png
+Terminal=true
+Categories=Application;Network;
+Encoding=UTF-8
